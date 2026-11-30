@@ -17,6 +17,8 @@ ON, OFF, ACCENT = "#5ce2ad", "#53657f", "#8caeff"
 class App:
     def __init__(self, root: tk.Tk):
         self.root = root
+        self.window_icon = tk.PhotoImage(master=root, file=str(Path(__file__).with_name("icon.png")))
+        root.iconphoto(True, self.window_icon)
         root.title("Логика · тренажёр логических схем")
         root.geometry("1280x850")
         root.minsize(1000, 700)
@@ -595,7 +597,7 @@ RS-триггер: активные единицей S и R; S устанавл�
 
 def main():
     try:
-        root = tk.Tk()
+        root = tk.Tk(className="LogicLinux")
     except tk.TclError as exc:
         raise SystemExit(f"Не удалось открыть окно: {exc}\nЗапускайте приложение в графическом сеансе Linux (X11/Wayland).") from exc
     try:

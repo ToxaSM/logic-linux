@@ -4,10 +4,10 @@
 
 ## Установка RPM на MOS12 (ROSA Linux)
 
-Скачайте [готовый RPM для МОС12](https://github.com/ToxaSM/logic-linux/raw/refs/heads/main/packages/logic-linux-1.0.0-1.mos12.noarch.rpm). Исходный RPM и контрольные суммы находятся в [каталоге пакетов](https://github.com/ToxaSM/logic-linux/tree/main/packages). Выполните в папке с загруженным файлом:
+Скачайте [готовый RPM для МОС12](https://github.com/ToxaSM/logic-linux/releases/download/v1.0.1/logic-linux-1.0.1-1.mos12.noarch.rpm). Исходный RPM и контрольные суммы находятся в [каталоге пакетов](https://github.com/ToxaSM/logic-linux/tree/main/packages). Выполните в папке с загруженным файлом:
 
 ```sh
-sudo dnf install ./logic-linux-1.0.0-1.mos12.noarch.rpm
+sudo dnf install ./logic-linux-1.0.1-1.mos12.noarch.rpm
 ```
 
 DNF установит зависимости из настроенных репозиториев: `python3 >= 3.8` и **`tkinter3`** — это имя пакета Tkinter в ROSA 2021.1 / MOS12. При отсутствии зависимостей на компьютере потребуется доступ к репозиториям. Сам RPM не содержит интерпретатор Python и Tk.
@@ -29,6 +29,13 @@ sudo dnf remove logic-linux
 Пакет `noarch` содержит только Python-код и данные; нативных библиотек в нём нет. Это локальная сборка без цифровой подписи ROSA. Исходный RPM и spec-файл также приложены для проверки и пересборки.
 
 Версия штатного Python и имя Tkinter проверены по [официальному репозиторию ROSA 2021.1](https://mirror.rosa.ru/rosa/rosa2021.1/repository/x86_64/main/release/).
+
+## Значок и ярлык
+
+После установки значок доступен в меню приложений и в ярлыке. Значок в заголовке окна отображается, если его показывает тема оформления рабочего стола.
+
+Чтобы добавить ярлык, найдите приложение в меню и выберите «Добавить на рабочий стол». Если такого пункта нет, скопируйте `/usr/share/applications/logic-linux.desktop` в папку рабочего стола и разрешите запуск ярлыка в его свойствах.
+
 
 ## Быстрый запуск без установки RPM
 
@@ -53,7 +60,7 @@ Arch Linux:
 sudo pacman -S python tk
 ```
 
-Распакуйте `logic-linux-1.0.0.tar.gz`, откройте терминал в папке `logic-linux-1.0.0` и выполните:
+Распакуйте `logic-linux-1.0.1.tar.gz`, откройте терминал в папке `logic-linux-1.0.1` и выполните:
 
 ```sh
 ./run.sh

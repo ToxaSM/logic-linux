@@ -9,6 +9,7 @@ Comment[ru]=Логические схемы, десять игровых уро�
 Exec=logic-linux
 TryExec=logic-linux
 Icon=logic-linux
+StartupWMClass=LogicLinux
 Terminal=false
 Categories=Education;Science;ComputerScience;
 Keywords=logic;circuits;boolean;
