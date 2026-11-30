@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Name=Logic
+Name[ru]=Логика
+GenericName=Logic circuit trainer
+GenericName[ru]=Тренажёр логических схем
+Comment=Logic circuits, ten game levels and a circuit editor
+Comment[ru]=Логические схемы, десять игровых уровней и конструктор
+Exec=logic-linux
+TryExec=logic-linux
+Icon=logic-linux
+Terminal=false
+Categories=Education;Science;ComputerScience;
+Keywords=logic;circuits;boolean;
+Keywords[ru]=логика;схемы;информатика;
+StartupNotify=false

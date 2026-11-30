@@ -1,0 +1,10 @@
+#!/usr/bin/python3
+"""System launcher installed by the RPM package."""
+import sys
+
+sys.dont_write_bytecode = True
+sys.path.insert(0, "/usr/share/logic-linux")
+
+from logic_linux.app import main
+
+main()
